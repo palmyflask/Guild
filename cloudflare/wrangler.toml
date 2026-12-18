@@ -1,0 +1,16 @@
+# Guild — Cloudflare Worker configuration
+# Owner: Jayden Imel <palmyflask@outlook.com>
+# Deploy from this folder:  wrangler deploy
+# Expected URL: https://guild.areturns13.workers.dev/
+# Health check: https://guild.areturns13.workers.dev/health
+# No API keys in this file. Set secrets with:
+#   wrangler secret put GEMINI_API_KEY
+
+name = "guild"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+SERVICE_NAME = "guild"
+WEBSITE = "https://palmyflask.github.io/discord/"
